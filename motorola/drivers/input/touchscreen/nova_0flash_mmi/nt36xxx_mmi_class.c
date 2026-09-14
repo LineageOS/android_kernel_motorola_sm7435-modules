@@ -694,6 +694,7 @@ static int nvt_mmi_pre_resume(struct device *dev)
 	else
 		fw_name = BOOT_UPDATE_FIRMWARE_NAME;
 
+	flush_work(&ts->nvt_fwu_work);
 	mutex_lock(&ts->lock);
 	NVT_LOG("update firmware: %s\n", fw_name);
 	nvt_update_firmware(fw_name);
