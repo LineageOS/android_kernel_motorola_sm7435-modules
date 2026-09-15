@@ -50,6 +50,24 @@
       "message": "Doesn\u0027t fix the issue, after a few reboots getting the same unresponsive touchscreen",
       "revId": "fb5587c894027f3581b93d85a0a790ad51a82042",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0057a727_b8a00011",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 32837
+      },
+      "writtenOn": "2026-09-15T03:37:07Z",
+      "side": 1,
+      "message": "it seems to me flush_work() doesn\u0027t address the issue since both firmware update paths are already serialized by ts-\u003elock. Instead, match the boot firmware update path by checking the update result and waiting for RESET_STATE_REK before continuing resume.",
+      "parentUuid": "aa5cf9d0_dd2deafe",
+      "revId": "fb5587c894027f3581b93d85a0a790ad51a82042",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
