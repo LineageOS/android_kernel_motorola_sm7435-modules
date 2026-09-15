@@ -33,6 +33,23 @@
       "message": "@dianlujitao@lineageos.org you get similar issues with your device?",
       "revId": "fb5587c894027f3581b93d85a0a790ad51a82042",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aa5cf9d0_dd2deafe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19979
+      },
+      "writtenOn": "2026-09-15T03:11:00Z",
+      "side": 1,
+      "message": "Doesn\u0027t fix the issue, after a few reboots getting the same unresponsive touchscreen",
+      "revId": "fb5587c894027f3581b93d85a0a790ad51a82042",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
