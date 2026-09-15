@@ -122,6 +122,24 @@
       "parentUuid": "9c6a68c4_091b7b9a",
       "revId": "fb5587c894027f3581b93d85a0a790ad51a82042",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b3e8aed1_43a2640a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 32837
+      },
+      "writtenOn": "2026-09-15T19:51:20Z",
+      "side": 1,
+      "message": "I\u0027m not sure this is the actual cause, but it might be worth trying. If the firmware update or the reset state check fails, we should at least see it clearly in the logs.\n\n```diff\n static int nvt_mmi_pre_resume(struct device *dev)\n {\n \tstruct nvt_ts_data *ts_data;\n \tchar *fw_name;\n+\tint32_t ret;\n\n \tGET_TS_DATA(dev);\n \tNVT_LOG(\"enter\\n\");\n\n \t...\n\n \tif (nvt_boot_firmware_name)\n \t\tfw_name \u003d nvt_boot_firmware_name;\n \telse\n \t\tfw_name \u003d BOOT_UPDATE_FIRMWARE_NAME;\n\n-\tflush_work(\u0026ts-\u003envt_fwu_work);\n \tmutex_lock(\u0026ts-\u003elock);\n \tNVT_LOG(\"update firmware: %s\\n\", fw_name);\n-\tnvt_update_firmware(fw_name);\n+\tret \u003d nvt_update_firmware(fw_name);\n+\tif (ret) {\n+\t\tNVT_ERR(\"download firmware failed: %d\\n\", ret);\n+\t} else {\n+\t\tret \u003d nvt_check_fw_reset_state(RESET_STATE_REK);\n+\t\tif (ret)\n+\t\t\tNVT_ERR(\"firmware reset state check failed: %d\\n\", ret);\n+\t}\n \tmutex_unlock(\u0026ts-\u003elock);\n```",
+      "parentUuid": "9339e145_a56c2b63",
+      "revId": "fb5587c894027f3581b93d85a0a790ad51a82042",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
