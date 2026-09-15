@@ -86,6 +86,42 @@
       "parentUuid": "9da00476_95e4369e",
       "revId": "fb5587c894027f3581b93d85a0a790ad51a82042",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9339e145_a56c2b63",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19979
+      },
+      "writtenOn": "2026-09-15T16:38:23Z",
+      "side": 1,
+      "message": "Will try that, thanks for the input",
+      "parentUuid": "0057a727_b8a00011",
+      "revId": "fb5587c894027f3581b93d85a0a790ad51a82042",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "54c9c368_7fca56ae",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19979
+      },
+      "writtenOn": "2026-09-15T16:38:23Z",
+      "side": 1,
+      "message": "It only happens on some boots, I haven\u0027t found a consistent way to reproduce reliably.",
+      "parentUuid": "9c6a68c4_091b7b9a",
+      "revId": "fb5587c894027f3581b93d85a0a790ad51a82042",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
