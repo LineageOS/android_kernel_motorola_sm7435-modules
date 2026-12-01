@@ -16,6 +16,7 @@
 #define pr_fmt(fmt) KMSG_COMPONENT ": " fmt
 
 #include <linux/module.h>
+#include <linux/memcontrol.h>
 #include <linux/kernel.h>
 #include <linux/bio.h>
 #include <linux/bitops.h>
@@ -1420,7 +1421,7 @@ out:
 	}
 
 #ifdef CONFIG_HYBRIDSWAP_CORE
-	hybridswap_record(zram, index, page->mem_cgroup);
+	hybridswap_record(zram, index, page_memcg(page));
 #endif
 	zram_slot_unlock(zram, index);
 
